@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/tiagomatos8/minesweeper#readme",
   "devDependencies": {
-    "babel-cli": "^6.26.0",
-    "babel-preset-env": "^1.6.1"
+    "@babel/cli": "^8.1.8",
+    "@babel/preset-env": "^8.1.5"
   }
 }
